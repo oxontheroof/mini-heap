@@ -1,5 +1,5 @@
 
-# MIN-I-HEAP --- MINimum Indexed HEAP
+# mini-heap - MINimum Indexed HEAP
 
 Implementation in C++ of an efficient heap structure, with an additional index. We are interested in having a vector where computing the minimal value is fast : hence, the purpose of the index is to retain the permutation made when `heapif`-ied, and at every operation / swap on the table, to maintain this index, such that the structure apparently acts like a vector.
 
