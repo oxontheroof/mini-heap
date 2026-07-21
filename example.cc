@@ -6,9 +6,10 @@
 
 // DO SOME OPERATIONS THEN
 
-void display_vector(std::vector<val> vec) {
+// displays a vector of values
+template <typename T> void display_vector(std::vector<T> vec) {
     std::cout << "{";
-    for (val v : vec) {
+    for (T v : vec) {
         std::cout << v << " "; 
     }
     std::cout << "}" << std::endl;
@@ -27,8 +28,26 @@ int main() {
 
     boundkeeping_vector bv(initial_vec, 4);
 
+    bv.display();
 
+    bv.incr(0); 
+    bv.incr(0); 
+    bv.incr(0); 
+    std::cout << "Increased 3 times the 0th" << std::endl;
     
+    bv.display();
+
+    bv.incr(0); 
+    bv.incr(0); 
+    bv.incr(0); 
+    std::cout << "Now, should have 3 -> 6 ...\n" << std::endl;
+    
+    bv.display();
+
+    bv.decr(3);
+    std::cout << "... and 4 -> 3" << std::endl;
+    
+    bv.display();
 
     return 0;
 
